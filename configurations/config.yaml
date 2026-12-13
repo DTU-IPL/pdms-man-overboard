@@ -1,0 +1,56 @@
+# Simulation parameters
+num_people: 100
+sim_duration: 6400 # seconds
+visualize: 1
+visualize_time: 0.001 # seconds between frames
+results_dir: 'results'
+verbosity: 2 # 0 = quiet, 1 = summary, 2 = detailed
+seed: 42
+
+# Leeway parameters (PIW-1)
+ad: 0.0096 # downwind slope (decimal)
+ac: 0.0054 # crosswind slope (decimal)
+bd: 0.0083 # downwind offset (m/s)
+bcp: 0.0067 # crosswind offset (m/s)
+dwstd: 0.12 # m/s
+cwstd: 0.094 # m/s
+
+# Wind and current parameters
+wind_mean: 25.
+wind_std: 5.
+wind_direction_mean: 90.0 # degrees
+wind_direction_std: 5. # degrees
+
+current_mean: 1.0
+current_std: 0.2
+current_direction_mean: 0.0 # degrees
+current_direction_std: 5. # degrees
+
+# UAV parameters
+uav_speed: 20.
+uav_start_time: 900 # seconds
+uav_altitude: 20. # meters
+uav_battery_life: 1800 # seconds
+
+# Camera parameters
+camera_fov_x: 45. # degrees
+camera_fov_y: 45. # degrees
+camera_fps: 30
+
+# Detection parameters
+detection_threshold: 0.3
+
+# Search parameters
+search_pattern: 'ipis' # 'zigzag', 'boustrophedon', 'spiral', 'pis' or 'ipis'
+n_std: 4.0 # standard deviations of the search ellipse
+
+# EKF parameters
+ekf_q: 4.0
+ekf_r: 1.0
+
+# Logging parameters
+logging:
+  save_config: true
+  save_uav_trajectory: false
+  save_diagnostics: true
+  save_rescue_curve: true

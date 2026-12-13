@@ -1,0 +1,7 @@
+results*/
+*.csv
+*.pdf
+*.ipynb
+__pycache__/
+*.pyc
+.venv/

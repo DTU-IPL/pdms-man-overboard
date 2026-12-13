@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "pdms-man-overboard: simulation and UAV search methods for Man Overboard incidents"
+type: software
+license: MIT
+repository-code: "https://github.com/DTU-IPL/pdms-man-overboard"
+authors:
+  - family-names: Angelis
+    given-names: Dimosthenis
+    affiliation: Technical University of Denmark
+  - family-names: Boukas
+    given-names: Evangelos
+    affiliation: Technical University of Denmark
+preferred-citation:
+  type: article
+  title: "Dynamic UAV-based search operations using probabilistic diffusion modeling of Man Overboard incident victims"
+  authors:
+    - family-names: Angelis
+      given-names: Dimosthenis
+      affiliation: Technical University of Denmark
+    - family-names: Boukas
+      given-names: Evangelos
+      affiliation: Technical University of Denmark
+  journal: "Robotics and Autonomous Systems"
+  volume: 207
+  year: 2027
+  start: 105801
+  doi: "10.1016/j.robot.2026.105801"
+  url: "https://doi.org/10.1016/j.robot.2026.105801"
+  publisher:
+    name: Elsevier
+  license: CC-BY-4.0
